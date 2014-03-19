@@ -17,36 +17,40 @@ The artifacts appear in maven central shortly after the release date.
 
 mockito-core
 ```groovy
-  //needs extra dependencies: objenesis & hamcrest
-  dependencies {
-    testCompile "org.mockito:mockito-core:1.9.5"
-  }
+//needs extra dependencies: objenesis & hamcrest
+dependencies {
+  testCompile "org.mockito:mockito-core:1.9.5"
+}
 ```
 
 mockito-all
 ```groovy
-  dependencies {
-    testCompile "org.mockito:mockito-all:1.9.5"
-  }
+dependencies {
+  testCompile "org.mockito:mockito-all:1.9.5"
+}
 ```
 
 ## Maven
 
 mockito-core
 ```xml
-  <!-- needs extra dependencies: objenesis & hamcrest -->
+<!-- needs extra dependencies: objenesis & hamcrest -->
+<dependency>
   <groupId>org.mockito</groupId>
   <artifactId>mockito-core</artifactId>  
   <version>1.9.5</version> 
   <scope>test</scope>
+</dependency>
 ```
 
 mockito-all
-```
+```xml
+<dependency>
   <groupId>org.mockito</groupId>
   <artifactId>mockito-all</artifactId>
   <version>1.9.5</version>
   <scope>test</scope>
+</dependency>
 ```
 
 # mockito-core VS mockito-all
