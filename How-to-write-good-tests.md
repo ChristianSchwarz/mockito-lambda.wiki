@@ -4,8 +4,8 @@ Give some love to the test code by following some _opinionated_ principles:
 
 #### Keep the testing code compact and readable
 
-To do that apply **merciless refactoring**, just as one will do for production code. Otherise it will be like creating the dreaded legacy code on the test side. 
-If tests cannot be easily refactored so is the production code, hence leading to legacy code. Always follow the route of the brave **refacorer**.
+To do that apply **merciless refactoring**, just as one will do for production code. Otherwise it will be like creating the dreaded legacy code on the test side. 
+If tests cannot be easily refactored so is the production code, hence leading to legacy code. Always follow the route of the brave **refactorer**.
  
 #### Avoid coding a tautology (where e.g. the test code generates things using the same regexp that is used in the parser)
 
@@ -23,7 +23,7 @@ Assertions.assertThat(processTemplate("param1", "param2")).isEqualTo("this is '%
 
 #### Cover as much of the range as possible, to show positive cases, and especially erroneous code paths.
 
-Usually this is best achievable when practicing _Test Driven Developement_, one can identify at design time what may break. Don't be too 
+Usually this is best achievable when practicing _Test Driven Development, one can identify at design time what may break. Don't be too 
 shy about coding a simple test case for a stupid things, you never know when or how this code will be used or even modified.
 
 One area one could investigate is _mutation testing_ with tools such as [PIT](http://pitest.org/).
@@ -33,7 +33,7 @@ One area one could investigate is _mutation testing_ with tools such as [PIT](ht
 _This is not a hardline, but crossing this line may have repercussions!_
 
 1. If the code mock a third party lib, and upon some upgrade of the third library, the logic changes a bit, but the suite suite will 
-   execute just fine, all because it's mocked. So later on, thinking everything is good to go, the buildwall is green after all, the software is deployed and ..._Boom !_
+   execute just fine, all because it's mocked. So later on, thinking everything is good to go, the build-wall is green after all, the software is deployed and ..._Boom !_
 
 2. It may be a sign that the current design is not decoupled enough with this third party library.
 
@@ -52,11 +52,11 @@ Some people have already written on the matter and experienced pain when mocking
 * http://blog.8thlight.com/eric-smith/2011/10/27/thats-not-yours.html
 * http://stackoverflow.com/questions/1906344/should-you-only-mock-types-you-own
 
-# Don't mock every thing, it's an antipattern
+#### Don't mock every thing, it's an anti-pattern
 
 If everything is mocked, are we really testing the production code? Don't hesitate to **not** mock!
 
-# Don't mock value objects
+#### Don't mock value objects
 
 Why one would even want to do that?
 
@@ -76,7 +76,7 @@ abstract class CustomerCreations {
 Mockito is about focusing about interactions between objects, which is the most essential part of the _Object Oriented Programming_ 
 (or [messaging](http://c2.com/cgi/wiki?AlanKayOnMessaging)).
 
-# Read the Growing Object Oriented Software Guided by Tests
+#### Read the Growing Object Oriented Software Guided by Tests
 
 Seriously this [book](http://www.amazon.com/Growing-Object-Oriented-Software-Guided-Tests/dp/0321503627) is a must read, it goes from the ground to a full 
 featured application. The authors explain many side of the development and how to achieve testing at different stage of the project lifecycle.
