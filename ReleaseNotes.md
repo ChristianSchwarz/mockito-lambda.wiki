@@ -1,4 +1,4 @@
-## Changed in pre 1.9.10 or 2.0.0 (**not yet released nor even complete**)
+## Changed in pre 1.9.10/2.0.0 (not yet released nor even complete)
 
 * When `Mockito.RETURNS_DEEP_STUBS` is used, Mockito will try harder to guess the real type given generics sufficent informations are compiled in the class. (This behavior will fallback to dumb deep stubs once serialization takes place).
 * Better error reporting when some type is not serializable.
