@@ -230,7 +230,7 @@ See issues tracker [here](http://code.google.com/p/mockito/issues/list?q=label:R
 
 This feature was invented by Dan North and should be helpful when dealing with legacy code. For example, you can create a mock that returns `SmartNulls` by default (e.g. unless stubbed). If your code under test tries to use the `SmartNull` it will throw an exception saying something along these lines:
 
-> You've got a NullPointerException here <clickable stack trace element> because you forgot to stub this method: <another clickable stack trace element>
+> You've got a NullPointerException here `<clickable stack trace element>` because you forgot to stub this method: `<another clickable stack trace element>`
 
 ```java
 Foo mock = (Foo.class, RETURNS_SMART_NULLS);
@@ -307,12 +307,12 @@ If you're an existing user then sorry for making your code littered with depreca
 **1. Stubbing methods with generic Answer interface**: 
 
 ```java
-   stub(mock.someMethod(anyString())).toAnswer(new Answer() {
-       Object answer(InvocationOnMock invocation) {
-           Object[args = invocation.getArguments();
-           Object mock = invocation.getMock();
-           return "called with arguments: " + args;
-       }});
+stub(mock.someMethod(anyString())).toAnswer(new Answer() {
+   Object answer(InvocationOnMock invocation) {
+       Object[args = invocation.getArguments();
+       Object mock = invocation.getMock();
+       return "called with arguments: " + args;
+   }});
 ```
 
 Useful for adding side effects or in some other non-trivial scenarios. Should be used carefully and occasionally. Adds more power and flexibility to the framework. As usual: with the great power comes the great responsibility :) Thanks to _John Hampton Jr_ for contributing a patch.
@@ -320,11 +320,11 @@ Useful for adding side effects or in some other non-trivial scenarios. Should be
 **2. Syntax modification**:
 
 ```java
-   //Instead of:
-   stubVoid(mock).toThrow(ex).on().someVoidMethod();
+//Instead of:
+stubVoid(mock).toThrow(ex).on().someVoidMethod();
 
-   //Since 1.5 you do:
-   doThrow(ex).when(mock).someVoidMethod();
+//Since 1.5 you do:
+doThrow(ex).when(mock).someVoidMethod();
 ```
 
 `stubVoid()` **has been deprecated** so a bit of clean up in your code is required (unless you don't care about compiler warnings). However, there should not be too much of a hassle since stubbing voids is pretty rare.
@@ -338,17 +338,17 @@ Syntax modification was required to make things more readable, more consistent a
 In rare scenarios we would like to use real objects but still take advantage of `verify()` and `stub()` methods. Spying on real objects is associated with controversial partial mocking feature. We discussed it [here](http://groups.google.com/group/mockito/browse_thread/thread/8b7ac0b7d18605ff/01d79bcd9627575f?lnk=gst&q=spying+on+real#01d79bcd9627575f)
 
 ```java
-   List list = new LinkedList();
-   List spy = spy(list);
+List list = new LinkedList();
+List spy = spy(list);
 
-   //wow, I can stub it!
-   stub(spy.size()).toReturn(100);
+//wow, I can stub it!
+stub(spy.size()).toReturn(100);
 
-   //wow, I can use it and add real elements to the list!
-   spy.add("one");
+//wow, I can use it and add real elements to the list!
+spy.add("one");
 
-   //wow, I can verify it!
-   verify(spy).add("one);
+//wow, I can verify it!
+verify(spy).add("one);
 ```
 
 Enough of wows, this feature should be used carefully and occasionally. With the great power...
@@ -401,15 +401,15 @@ stub(mock.getStuff())
 **Started using field names** of annotated (`@Mock`) mocks for printing failed interactions. That gives better readability and also promotes good names for fields. For example following mock:
 
 ```java
-  @Mock private LinkedList listOfArticles;
+@Mock private LinkedList listOfArticles;
 
-  //in case of verification error, will be printed like that: 
+//in case of verification error, will be printed like that: 
 
-  "Wanted but not invoked: listOfArticles.clear();"
+"Wanted but not invoked: listOfArticles.clear();"
 
-  //In previous version, it would be like that:
+//In previous version, it would be like that:
 
-  "Wanted but not invoked: LinkedList.clear();"
+"Wanted but not invoked: LinkedList.clear();"
 ```
 
 **To be more consistent** with previous feature, invocations are printed with **lowercase first letter**. For example if you happened to mock a `LinkedList` then the verification error will show `linkedList.clear()` instead of `LinkedList.clear()`.
@@ -443,7 +443,7 @@ stub(mock.getStuff())
 * added `never()` method which is an alias to `times(0)`. It makes the test code explicit and nicely communicates an intent (thanks to Liz Keogh for this suggestion).
 
 ```java
-  verify(mock, never()).someMethod();
+verify(mock, never()).someMethod();
 ```
 
 * if `times(0)` or `never()` fails the exception is explicit (`NeverWantedButInvoked`).
