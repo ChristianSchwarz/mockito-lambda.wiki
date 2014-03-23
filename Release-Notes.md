@@ -14,6 +14,8 @@
 * Many, many smaller bugfixes (some around JDK7 classes) reported and sometime fixed by the community.
 * Not released, and done since a long time, we have a TestNG integration classes, please have a look [there](https://github.com/mockito/mockito/tree/master/subprojects/testng/src/main/java/org/mockito/testng)
 
+* Moved wiki pages here on github. *Marcin Grzejszczak* and others reviewed them.
+
 **Please check theses features in the realworld**
 Note that all features annotated with `@Incubating` may have issues, and API may change before it's considered stable.
 
