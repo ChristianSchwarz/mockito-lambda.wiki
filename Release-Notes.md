@@ -1,23 +1,23 @@
 ## Changed in pre 1.9.10/2.0.0 (not yet released nor even complete)
 
-* When `Mockito.RETURNS_DEEP_STUBS` is used, Mockito will try harder to guess the real type given generics sufficent informations are compiled in the class. (This behavior will fallback to dumb deep stubs once serialization takes place).
+* When `Mockito.RETURNS_DEEP_STUBS` is used, Mockito will try harder to guess the real type given generics sufficient informations are compiled in the class. (This behavior will fall-back to dumb deep stubs once serialization takes place).
 * Better error reporting when some type is not serializable.
 * Mockito mocks can serialize / deserialize in another classloader `mock(SomeClass.class, withSettings().serializable(SerializableMode.ACROSS_CLASSLOADERS))`. Beware though as this feature is incubating.
 * Added JDK8 defender methods support, thanks to *Bartłomiej Alberski*
-* *Lovro Pandžić* contributed a very nice idea on BDD aliases of Mockito : uou can now augment the readability of your BBD test by writing : `then(person).should(times(2)).ride(bike);` or `then(person).verify(times(2)).ride(bike);`
-* Added Travis continuous build and Coveralls for test coverage. These guys are doing a great job for the opensource community.
-* *Tim Perry* was involved in fixes rgarding `timeout` verfications, and he also implemented an *after* verfication mode.
+* *Lovro Pandžić* contributed a very nice idea on BDD aliases of Mockito : you can now augment the readability of your BDD test by writing : `then(person).should(times(2)).ride(bike);` or `then(person).verify(times(2)).ride(bike);`
+* Added Travis continuous build and Coveralls for test coverage. These guys are doing a great job for the open source community bu providing simple tools to ensure the software works. Thx guys.
+* *Tim Perry* was involved in fixes regarding `timeout` verifications, and he also implemented an *after* verification mode.
 * *Tomasz Bartczak* contributed a way to provide custom answers in `@Mock` annotation.
 * `Mockito.RETURNS_DEEP_STUBS` serialization fix, thanks to the help of *Marcin Grzejszczak*.
 * Constructor is a bit smarter when, there is two constructors with the same number of arguments, thanks to *Marcin Grzejszczak*.
 * Objenesis library, maintained by *Henri Tremblay* has been bumped to 2.1, so now you can use some remaining features on Dalvik too.
-* Many, many smaller bugfixes around JDK7 classes reported and sometime fixed by the comminity.
+* Many, many smaller bugfixes around JDK7 classes reported and sometime fixed by the community.
 * Not released, and done since a long time, we have a TestNG integration classes, please have a look [there](https://github.com/mockito/mockito/tree/master/subprojects/testng/src/main/java/org/mockito/testng)
 
-**Please check thses features in the realworld**
+**Please check theses features in the realworld**
 Note that all features annotated with `@Incubating` may have issues, and API may change before it's considered stable.
 
-**Special mentions to the comminuty**
+**Special mentions to the community**
 * So many thanks goes to *Eric Lefevre*, *Bartosz Bańkowski*, *Tomek Kaczanowski* who are watching the mailing list a answering for us, while the team is kinda busy on something else.
 
 ## Changed in 1.9.5 (06-10-2012)
