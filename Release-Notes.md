@@ -9,9 +9,9 @@
 * *Tim Perry* was involved in fixes regarding `timeout` verifications, and he also implemented an *after* verification mode.
 * *Tomasz Bartczak* contributed a way to provide custom answers in `@Mock` annotation.
 * `Mockito.RETURNS_DEEP_STUBS` serialization fix, thanks to the help of *Marcin Grzejszczak*.
-* Constructor is a bit smarter when, there is two constructors with the same number of arguments, thanks to *Marcin Grzejszczak*.
 * Objenesis library, maintained by *Henri Tremblay* has been bumped to 2.1, so now you can use some remaining features on Dalvik too.
-* Many, many smaller bugfixes around JDK7 classes reported and sometime fixed by the community.
+* Constructor is a bit smarter when, there is two constructors with the same number of arguments, thanks to *Marcin Grzejszczak*.
+* Many, many smaller bugfixes (some around JDK7 classes) reported and sometime fixed by the community.
 * Not released, and done since a long time, we have a TestNG integration classes, please have a look [there](https://github.com/mockito/mockito/tree/master/subprojects/testng/src/main/java/org/mockito/testng)
 
 **Please check theses features in the realworld**
