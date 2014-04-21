@@ -1,1 +1,1 @@
-More info [here](wiki/MockitoForOtherLanguages)
+More info [here](Mockito-for-other-languages)

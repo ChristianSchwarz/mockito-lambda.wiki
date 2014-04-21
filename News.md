@@ -26,7 +26,7 @@
 
 *02-10-2008*: Erik Doernenburg & Dan North gave a full day Test Driven Development tutorial at [JAOO 2008](http://jaoo.dk/aarhus-2008/conference/) conference. They used JUnit4 and Mockito.
 
-http://mockito.googlecode.com/svn/wiki/images/jaoo08.png
+![JAOO08](images/jaoo08.png "JAOO08")
 
 *25-09-2008*: Mockito invited to [Devoxx 2008](http://www.javoxx.com/display/JV08/Home) conference in Antwerp. Watch out for [this session](http://www.devoxx.com/display/JV08/Mockito+in+action) on 08-12-2008 in the Tools in Action track.
 
@@ -34,7 +34,7 @@ http://mockito.googlecode.com/svn/wiki/images/jaoo08.png
 
 *07-08-2008*: "Don't give up on mocking" presentation by Szczepan Faber at [Agile 2008](http://www.agile2008.org/) conference in Toronto. Here is [a short note](http://monkeyisland.pl/2008/08/27/mockito-after-agile2008) from the speaker.
 
-http://mockito.googlecode.com/svn/wiki/images/agile08.png
+![Agile08](http://mockito.googlecode.com/svn/wiki/images/agile08.png "Agile08")
 
 *Early 2008*: Szczepan Faber introduced Mockito to the [Guardian project](http://guardian.co.uk). A mix of Guardian and Thoughtworks developers started using Mockito.
 
