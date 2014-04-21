@@ -1,6 +1,6 @@
 ## Changed in pre 1.9.10/2.0.0 (not yet released nor even complete)
 
-* When `Mockito.RETURNS_DEEP_STUBS` is used, Mockito will try harder to guess the real type given generics sufficient informations are compiled in the class. (This behavior will fall-back to dumb deep stubs once serialization takes place).
+* When `Mockito.RETURNS_DEEP_STUBS` is used, Mockito will try harder to guess the real type given generics sufficient informations are compiled in the class. (This behavior will fall-back to dumb deep stubs once serialization takes place). See [issue 230](https://code.google.com/p/mockito/issues/detail?id=230)
 * Better error reporting when some type is not serializable.
 * Mockito mocks can serialize / deserialize in another classloader `mock(SomeClass.class, withSettings().serializable(SerializableMode.ACROSS_CLASSLOADERS))`. Beware though as this feature is incubating.
 * Added JDK8 defender methods support, thanks to *Bartłomiej Alberski*
