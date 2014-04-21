@@ -1,6 +1,6 @@
 I was asked to provide some comparison with [RMock](http://rmock.sourceforge.net/documentation/xdoc.html) library. I was never an _RMock_ user so the comparison may not be perfect. Don't hesitate to give feedback.
 
-Also, bear in mind that this is just a syntax-wise comparison. Mockito is actually a spying framework disguised into a mocking framework. This means that there is a big difference in the style of testing. You can read more about it on Mockito pages or on my [blog](http://monkeyisland.pl/category/mockito).
+Also, bear in mind that this is just a syntax-wise comparison. Mockito is actually a spying framework disguised into a mocking framework. This means that there is a big difference in the style of testing. You can read more about it on Mockito pages or on [Szczepan's blog](http://monkeyisland.pl/category/mockito).
 
 ## Verifying the method was called
 
