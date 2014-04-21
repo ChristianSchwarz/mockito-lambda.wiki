@@ -1,4 +1,4 @@
-## If you want to use Mockito with jvm < 1.5 you have 3 options:
+## If you want to use Mockito with JVM < 1.5 you have 3 options:
 
 1. get **all your code** upgraded to newer java (c'mon, you've got to do it at some point, plus JDK5 has already reached its end of servce life!)
 
