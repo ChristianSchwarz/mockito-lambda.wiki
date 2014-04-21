@@ -34,7 +34,7 @@
 
 *07-08-2008*: "Don't give up on mocking" presentation by Szczepan Faber at [Agile 2008](http://www.agile2008.org/) conference in Toronto. Here is [a short note](http://monkeyisland.pl/2008/08/27/mockito-after-agile2008) from the speaker.
 
-![Agile08](http://mockito.googlecode.com/svn/wiki/images/agile08.png "Agile08")
+![Agile08](images/agile08.png "Agile08")
 
 *Early 2008*: Szczepan Faber introduced Mockito to the [Guardian project](http://guardian.co.uk). A mix of Guardian and Thoughtworks developers started using Mockito.
 
