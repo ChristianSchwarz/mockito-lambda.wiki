@@ -5,7 +5,7 @@ A Spring framework extension that simplifies creation of the mocks in the spring
 <mockito:mock class="java.util.Date" id="mockedDate" /> <mockito:spy id="beanToBeSpied" />
 ```
 
-THe project [homepage](https://bitbucket.org/kubek2k/springockito/wiki/Home)
+The project [homepage](https://bitbucket.org/kubek2k/springockito/wiki/Home)
 
 ## Springockito-annotations
 An Spring framework extension that pushes former approach even further - all the configuration is annotations based - no need to create special mock overriding contexts. More info [here](https://bitbucket.org/kubek2k/springockito/wiki/springockito-annotations)
