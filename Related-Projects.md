@@ -23,3 +23,59 @@ Project to investigate the possibility of injecting objects into _Collections_ u
 ```
 
 See [here](https://github.com/jameskennard/mockito-collections/) to read more about it.
+
+### Spock Subjects-Collaborators Extension
+Spock subject-collaborators extension is a port of the Mockito's @InjectMocks functionality for [Spock](http://code.google.com/p/spock/).
+
+It allows you to annotate your objects (most preferably system under test) with @Subject annotation (In Mockito it would be @InjectMocks). Any object that you would like to have injected to your @Subject annotated object you have to annotate with @Collaborator. The main difference between the approaches is such that here in Spock you have to create mocks manually and in Mockito @Mock annotation does that for you. Below you have an example of how to use it (remember that Spock is a groovy based testing framework).
+
+```groovy
+package com.blogspot.toomuchcoding.spock.subjcollabs
+
+import spock.lang.Specification
+import com.blogspot.toomuchcoding.spock.subjcollabs.Collaborator
+import com.blogspot.toomuchcoding.spock.subjcollabs.Subject
+
+class ConstructorInjectionSpec extends Specification {
+
+    public static final String TEST_METHOD_1 = "Test method 1"
+
+    SomeOtherClass someOtherClassNotToBeInjected = Mock()
+
+    @Collaborator
+    SomeOtherClass someOtherClass = Mock()
+
+    @Subject
+    SomeClass systemUnderTest
+
+    def "should inject collaborator into subject"() {
+        given:
+        someOtherClass.someMethod() >> TEST_METHOD_1
+
+        when:
+        String firstResult = systemUnderTest.someOtherClass.someMethod()
+
+        then:
+        firstResult == TEST_METHOD_1
+        systemUnderTest.someOtherClass == someOtherClass
+    }
+
+
+    class SomeClass {
+        SomeOtherClass someOtherClass
+
+        SomeClass(SomeOtherClass someOtherClass) {
+            this.someOtherClass = someOtherClass
+        }
+    }
+
+    class SomeOtherClass {
+        String someMethod() {
+            "Some other class"
+        }
+    }
+
+}
+```
+
+See [here](https://github.com/marcingrzejszczak/spock-subjects-collaborators-extension) to read more about it.
