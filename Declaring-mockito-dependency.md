@@ -11,4 +11,4 @@ and synced to the Maven Central Repository.
 
 Legacy builds with manual dependency management can use 1.* "mockito-all" distribution.
 It can be downloaded from Mockito's Bintray repository or Bintray's jcenter. 
-"mockito-all" distribution has been discontinued in Mockito 2.0.
+"mockito-all" distribution has been discontinued in Mockito 2.*.
