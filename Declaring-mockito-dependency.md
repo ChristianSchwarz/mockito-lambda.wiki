@@ -9,6 +9,6 @@ Maven users can declare a [dependency on mockito-core](http://search.maven.org/#
 Mockito is automatically published to [Bintray's jcenter](http://jcenter.bintray.com/org/mockito/mockito-core)
 and synced to the Maven Central Repository.
 
-Legacy builds that use Mockito 1.* can use might use mockito-all package that can be downloaded from [Mockito's Bintray repository](https://bintray.com/szczepiq/maven/mockito/_latestVersion)
-or [Bintray's jcenter](http://jcenter.bintray.com/org/mockito/mockito-all).
-"mockito-all" distribution has been [discontinued](https://github.com/mockito/mockito/issues/153) in Mockito 2.0.
+Legacy builds with manual dependency management can use 1.* "mockito-all" distribution.
+It can be downloaded from Mockito's Bintray repository or Bintray's jcenter. 
+"mockito-all" distribution has been discontinued in Mockito 2.0.
