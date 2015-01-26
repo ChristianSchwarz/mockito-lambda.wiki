@@ -48,7 +48,7 @@ No. From the standpoint of testing... private methods don't exist. More about pr
 #### Is Mockito thread-safe?
 
 For healthy scenarios Mockito plays nicely with threads. For instance, you can run tests in parallel to speed up the build. 
-Also, You can let multiple threads call methods on a shared mock to test in concurrent conditions. Check out a 
+Also, you can let multiple threads call methods on a shared mock to test in concurrent conditions. Check out a 
 [`timeout()`](http://docs.mockito.googlecode.com/hg/org/mockito/Mockito.html#22) feature for testing concurrency.
 
 However Mockito is only thread-safe in healthy tests, that is tests without multiple threads stubbing/verifying a shared mock.
