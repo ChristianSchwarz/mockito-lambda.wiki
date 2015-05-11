@@ -43,7 +43,7 @@ If you deal with scary legacy code you can use [JMockit](http://jmockit.dev.java
 
 #### Can I mock private methods?
 
-No. From the standpoint of testing... private methods don't exist. More about private methods [here](MockitoAndPrivateMethods).
+No. From the standpoint of testing... private methods don't exist. More about private methods [here](/mockito/mockito/wiki/Mockito-And-Private-Methods).
 
 #### Is Mockito thread-safe?
 
