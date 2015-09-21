@@ -94,7 +94,7 @@ manually find the previous test that was not written correctly.
 
 #### Why does Mockito keep ThreadLocal state?
 
-Mockito uses `ThreadLocal` state to implement a gorgeous mocking syntax in a language full of constrains (yes, it's java). Fortunately, every 
+Mockito uses `ThreadLocal` state to implement a gorgeous mocking syntax in a language full of constraints (yes, it's java). Fortunately, every 
 time you interact with Mockito framework it validates the `ThreadLocal` state in case you misused the api.
 
 #### Can I `thenReturn()` an inlined `mock()` ?
