@@ -93,7 +93,7 @@ mock.add("20 GBP");
 ```java
 //non-greedy - passes:
 inOrder.verify(mock, times(1)).add(startsWith("10"));
-inOrder.verify(mock).add(startsWith("20");
+inOrder.verify(mock).add(startsWith("20"));
 
 //non-greedy - also passes:
 inOrder.verify(mock, times(2)).add(startsWith("10"));
