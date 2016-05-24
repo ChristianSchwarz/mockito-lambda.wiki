@@ -1,9 +1,6 @@
-Welcome to the mockito wiki!
-
-* [Release Notes](https://github.com/mockito/mockito/blob/master/doc/release-notes/official.md)
-* If you have questions, please read our [[FAQ]]
-* [Read the features and motivation](Features And Motivations)
-* Want to contribute, read [this](https://github.com/mockito/mockito/blob/master/.github/CONTRIBUTING.md)
-* [[License]]
-* [[Quotes]]
-* [[Related Projects]]
+|           Method       | returns immediatly when ...           | 
+|------------------------|---------------------------------------|
+|never().within(50)      | a matching call was detected, the verification fail          |
+|atLeast(int).within(50) | more matching calls than needed were detected, the test pass|
+|atMost(int).within(50)  | more matching calls than expected were detected, the verification fail 
+|only().within(50)       | more than one matching calls was detected, the verification fail |
