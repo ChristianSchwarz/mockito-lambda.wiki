@@ -10,3 +10,7 @@
 |after(..).never()  | an invocation occures          | never                | never | no invocation occured|
 |after(..).only()   | an other invocation occures    | never                | never | no other invocation occured|
 |timeout(..).only() | an other invocation occures    | never                | never | no other invocation occured|
+
+
+Issues And PR's about concurrent verification
+ * [#424 Inorder timeouts](https://github.com/mockito/mockito/pull/424) & [#20 Implemented support for InOrder evaluation of Timeout VerificationMode](https://github.com/mockito/mockito/pull/20) & 
