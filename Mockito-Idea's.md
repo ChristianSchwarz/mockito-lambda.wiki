@@ -1,10 +1,10 @@
-**Code Duplicates**
+## Code Duplicates
 
 org.mockito.internal.configuration.SpyAnnotationEngine.assertNoIncompatibleAnnotations(Class, Field, Class...)
 org.mockito.internal.configuration.injection.scanner.InjectMocksScanner.assertNoAnnotations(Field, Class...)
 
 
-**Simplification**
+## Simplification
 
 * use Arrays.equals(Object[],Object[]) here -> [InvocationMatcher.hasSameMethod(..)](https://github.com/mockito/mockito/blob/master/src/main/java/org/mockito/internal/invocation/InvocationMatcher.java#L107)
 
@@ -12,7 +12,7 @@ org.mockito.internal.configuration.injection.scanner.InjectMocksScanner.assertNo
  
 * JUnitFailureHacker.isEmtpy() shozuld use String.isEmpty()
 
-** Mockito IDE PlugIn **
+## Mockito IDE PlugIn
 
 Should find common errors while coding.
 
